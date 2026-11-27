@@ -1,0 +1,12 @@
+###### Class com.unity3d.player.NativeLoader (com.unity3d.player.NativeLoader)
+.class public abstract Lcom/unity3d/player/NativeLoader;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method static final native load(Ljava/lang/String;)Z
+.end method
+
+.method static final native unload()Z
+.end method

@@ -1,0 +1,133 @@
+###### Class com.google.android.gms.internal.p002firebaseauthapi.zzaey (com.google.android.gms.internal.firebase-auth-api.zzaey)
+.class public final Lcom/google/android/gms/internal/firebase-auth-api/zzaey;
+.super Ljava/lang/Object;
+.source "com.google.firebase:firebase-auth@@23.2.0"
+
+
+# instance fields
+.field private final zza:Ljava/lang/String;
+
+.field private final zzb:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 3
+
+    .line 3
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, p1, v0}, Lcom/google/android/gms/internal/firebase-auth-api/zzaey;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private constructor <init>(Landroid/content/Context;Ljava/lang/String;)V
+    .registers 6
+
+    .line 5
+    const-string v0, "FBA-PackageInfo"
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    invoke-static {p1}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 7
+    invoke-static {p2}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotEmpty(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/google/android/gms/internal/firebase-auth-api/zzaey;->zza:Ljava/lang/String;
+
+    const/4 v2, 0x0
+
+    .line 8
+    :try_start_f
+    invoke-static {p1, v1}, Lcom/google/android/gms/common/util/AndroidUtilsLight;->getPackageCertificateHashBytes(Landroid/content/Context;Ljava/lang/String;)[B
+
+    move-result-object p1
+    :try_end_13
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_f .. :try_end_13} :catch_32
+
+    if-nez p1, :cond_2a
+
+    .line 15
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v1, "single cert required: "
+
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 16
+    iput-object v2, p0, Lcom/google/android/gms/internal/firebase-auth-api/zzaey;->zzb:Ljava/lang/String;
+
+    return-void
+
+    :cond_2a
+    const/4 p2, 0x0
+
+    .line 17
+    invoke-static {p1, p2}, Lcom/google/android/gms/common/util/Hex;->bytesToStringUppercase([BZ)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/firebase-auth-api/zzaey;->zzb:Ljava/lang/String;
+
+    return-void
+
+    .line 11
+    :catch_32
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v1, "no pkg: "
+
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 12
+    iput-object v2, p0, Lcom/google/android/gms/internal/firebase-auth-api/zzaey;->zzb:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zza()Ljava/lang/String;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/firebase-auth-api/zzaey;->zzb:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final zzb()Ljava/lang/String;
+    .registers 2
+
+    .line 2
+    iget-object v0, p0, Lcom/google/android/gms/internal/firebase-auth-api/zzaey;->zza:Ljava/lang/String;
+
+    return-object v0
+.end method

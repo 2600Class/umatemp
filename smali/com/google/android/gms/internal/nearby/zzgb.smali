@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.nearby.zzgb (com.google.android.gms.internal.nearby.zzgb)
+.class final synthetic Lcom/google/android/gms/internal/nearby/zzgb;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-nearby@@18.0.0"

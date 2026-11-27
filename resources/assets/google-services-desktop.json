@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1049568707219",
+    "project_id": "gallop-en",
+    "storage_bucket": "gallop-en.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049568707219:android:3adee7b92826e56f3c0366",
+        "android_client_info": {
+          "package_name": "com.cygames.umamusume"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049568707219-a3oup2cjm1qn5imihce2rijgfehc7k3j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cygames.umamusume",
+            "certificate_hash": "124f26160ebe442e04a4543d3f6228c7337d30be"
+          }
+        },
+        {
+          "client_id": "1049568707219-k4us3flf7blq9fn65ophtost3vh8m9g8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU84_cxK_zlzvucZAizWwVdR4iCpcJtlE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049568707219-k4us3flf7blq9fn65ophtost3vh8m9g8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
